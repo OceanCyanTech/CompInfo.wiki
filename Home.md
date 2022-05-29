@@ -1,4 +1,5 @@
 Welcome to the CompInfo GitHub Repo!
+For Help, click this link: https://github.com/OceanCyanTech/CompInfo/wiki/Help
 
 # Installing CompInfo:
 * Download Link: https://github.com/OceanCyanTech/CompInfo/releases
