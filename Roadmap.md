@@ -1,7 +1,7 @@
 # Roadmap for CompInfo Main Release
-🟢 - Feature Possible For Sure
-🟡 - Feature might not be possible
-🔵 - Feature might arrive in the next Beta Build
+> 🟢 - Feature Possible For Sure
+> 🟡 - Feature might not be possible
+> 🔵 - Feature might arrive in the next Beta Build
 
 ## Version 1.0.1: October 2022:
 * 🟢🔵 Include more information in Computer Summary
