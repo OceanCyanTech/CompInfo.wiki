@@ -1,12 +1,13 @@
 # Roadmap for CompInfo Main Release
 🟢 - Feature Possible For Sure
 🟡 - Feature might not be possible
-🔵 - Feature will arrive in the next Beta Build
+🔵 - Feature might arrive in the next Beta Build
 
 ## Version 1.0.1: October 2022:
 * 🟢🔵 Include more information in Computer Summary
 * 🟡 Change GPU to Display and include more information
 * 🟡 Include new sub-category for Hardware: Conflicts
+* 🟡🔵  Add icons before info title
 
 ## Version 1.0.2: May 2023:
 * 🟢 Remove copy buttons and make information selectable
