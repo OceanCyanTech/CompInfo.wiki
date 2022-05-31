@@ -1,0 +1,1 @@
+This is our discord server: https://discord.gg/9emhaEh6s3
