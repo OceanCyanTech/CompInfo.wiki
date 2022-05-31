@@ -5,7 +5,7 @@ Welcome to the CompInfo GitHub Repo!
 * Download Link: https://github.com/OceanCyanTech/CompInfo/releases
 * There are two packages, one with the WindowsAppSDK Runtime.exe and one without it.
 The one without the WindowsAppSDK Runtime.exe is lesser in size than the one with it.
-If you choose the one without it, then you have to install WindowsAppSDK Runtime PREVIEW 3 if your PC doesn't has it!
+If you choose the one without it, then you have to install WindowsAppSDK Runtime 1.0.3 if your PC doesn't has it!
 Official Link: https://docs.microsoft.com/en-us/windows/apps/windows-app-sdk/downloads.
 
 # Title Bar Color
