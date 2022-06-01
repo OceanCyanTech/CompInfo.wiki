@@ -1,0 +1,1 @@
+This page contains the list of changes in every Beta build. Please note that these changes and features might not be present in the official releases. Some might be scrapped out.
