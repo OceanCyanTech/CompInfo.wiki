@@ -15,5 +15,6 @@
 * 🟨 Remove copy buttons and make information selectable
 * 🟧 Setting for Real-Time Updating for Processes & Print Jobs
 * 🟧 Include Left & Left Minimal in Navigation Style Setting
+* 🟨🔵 More information in OS Info
 
 MORE CHANGES & FEATURES WILL BE UPDATED SOON!
